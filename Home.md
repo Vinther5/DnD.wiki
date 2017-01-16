@@ -1,1 +1,1 @@
-I'm gonna add characters in this wiki maybe, I dunno. ¯\\\_(ツ)_/¯
+<a href='https://github.com/Vinther5/DnD/wiki/Characters'>List of Player Characters</a>
