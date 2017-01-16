@@ -1,1 +1,1 @@
-I'm gonna add characters in this wiki maybe, I dunno. ¯\_(ツ)_/¯
+I'm gonna add characters in this wiki maybe, I dunno. ¯\\_(ツ)_/¯
