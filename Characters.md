@@ -1,4 +1,9 @@
 ### List of Player Characters
-* Firbolg
-* Aero
-* other guy starting with A
+* <a href='link'>Firbolg</a>
+* <a href='link'></a>
+* <a href='link'></a>
+* <a href='link'></a>
+* <a href='link'></a>
+* <a href='link'></a>
+* <a href='link'></a>
+* <a href='link'></a>
